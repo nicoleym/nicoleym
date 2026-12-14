@@ -5,7 +5,7 @@ I'm a designer with a specialty in product and business strategy, shipping with 
 | Build | Status | What it is |
 |---|---|---|
 | [Vote Or Else](https://voteorelse.com) | Live Product | Web app, plus a SwiftUI iOS build. Next.js, TypeScript, Postgres. A personal California ballot from a street address: 1,248 contests across all 58 counties, kept current by scheduled agents, with a film that re-encodes in the visitor's browser to show their own countdown. |
-| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. Friends describe you, make your profile, and swipe for you. Everyone hangs out IRL together. |
+| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. Friends describe you, make your profile, and swipe for you. Everyone hangs out IRL together. Launched on App Store, since shut down. |
 | [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. An explosion of fun or a commentary on our collective numbing, built as a reusable module. |
 | [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. One scroll-based manifesto and a shut down investment reservation workflow. |
 | [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake where people can speak or type what they now about my attacks, with personal data encrypted field by field. A moth cursor. |
