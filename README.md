@@ -1,14 +1,28 @@
 I'm a designer with a specialty in product and business strategy, shipping with AI and learning as I go. I make plans and agents write 100% of code; we set checks, test together, and I approve final merge. This page tracks what my technical progress by skill.
 
-**Live:** [voteorelse.com](https://voteorelse.com) · [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) · [meetjury.com](https://meetjury.com) · [sizzler](https://github.com/nicoleym/sizzler)
+## Builds
 
-## Design engineering
+| Build | Status | What it is |
+|---|---|---|
+| [Vote Or Else](https://voteorelse.com) | Live Product | Web app, plus a SwiftUI iOS build. Next.js, TypeScript, Postgres. A personal California ballot from a street address: 1,248 contests across all 58 counties, kept current by scheduled agents, with a film that re-encodes in the visitor's browser to show their own countdown. |
+| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. A dating app where friends sit as the jury. Voice recordings become written reflections, with safety handling decided in code. |
+| [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. A hero made of cut-out objects that respond to the pointer, built as a reusable module. |
+| [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. One scroll value drives the whole page: an object scene, a scroll-scrubbed logo film, a letter with a signature that draws itself, and a flashlight reveal, before the page hands scrolling back. |
+| [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake where people can speak instead of type, with personal data encrypted field by field. The cursor is a moth on a damped spring that flies, brakes, and folds its wings to perch. |
+| [smokecheeky.com](https://smokecheeky.com) | Prototype | Web. Plain JavaScript and three.js in a single file. A concept brand with a WebGL product scene built from layered cut-outs, a waitlist, and its own imagery lab for composing renders. |
+| [sizzler](https://github.com/nicoleym/sizzler) | Prototype | Local web tool. JavaScript. A timeline editor for coded product films; notes left on a scene go straight to a coding agent. |
+| [fragilefranchises.com](https://www.fragilefranchises.com) | Personal | Web. Plain JavaScript, no framework. A long read in chapters, opening on a neon sign drawn on canvas with a synthesized hum, then hand-built SVG charts and an evidence timeline. |
+| [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) | Personal | Web. React and Vite. Portfolio with scroll-scored sections, hand-traced SVG drawing, and its own design system. |
+| [nym.design](https://nym.design) | Personal | Web. A canvas hero, verified against the original at three screen sizes. |
+
+## Design engineering and marketing
 
 - **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** — React. Scroll-scored sections, hand-traced SVG drawing, its own design system.
 - **Jury (iOS)** — SwiftUI interface and motion in the production app; about 940 commits since October 2024.
 - **[Vote Or Else](https://voteorelse.com)** — a personal ballot from an address: 1,248 contests made readable on a phone, with accessibility rules enforced as build errors.
 - **[sizzler](https://github.com/nicoleym/sizzler)** — a timeline editor for coded product films. Notes left in the editor are picked up by a coding agent.
 - **[nym.design](https://nym.design)** — canvas hero, verified against the original at three screen sizes.
+- **Film** — launch and campaign videos for Vote Or Else and product demos for Jury. The Thank You For Voting trailer is written as code and rendered frame by frame with Playwright and ffmpeg.
 
 ## AI-enabled shipping
 
@@ -30,15 +44,6 @@ I'm a designer with a specialty in product and business strategy, shipping with 
 - **Security** — field-level AES-256-GCM encryption for personal data, bot checks that fail closed, rate limits, strict content security policy, signed Stripe webhooks.
 - **Checks** — Jury's server tests run in GitHub Actions on every pull request; Vote Or Else gates every push locally.
 - **Not yet** — staging environments, monitoring and alerting, recorded eval runs against the live models.
-
-## Product
-
-| Shipped | What | When |
-|---|---|---|
-| [Vote Or Else](https://voteorelse.com) | Nonpartisan California voter guide. All 58 counties; about 39,000 visitors around the election. | Jul–Nov 2026 |
-| Jury | iOS dating app. App Store releases 1.0.1–1.0.7. | Oct 2024–present |
-| [sizzler](https://github.com/nicoleym/sizzler) | Editor for coded product films. | Dec 2026 |
-| [meetjury.com](https://meetjury.com), [commandnew.co](https://commandnew.co) | Marketing sites. | 2026 |
 
 ## AI/ML
 
