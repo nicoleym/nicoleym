@@ -1,4 +1,4 @@
-I'm a designer with a specialty in product and business strategy, shipping with AI and learning as I go. I make plans and agents write 100% of code; we set checks, test together, and I approve final merge. This page tracks what my technical progress by skill.
+I'm a designer with a specialty in product and business strategy, shipping with AI and learning as I go. I make plans and agents write 100% of code; we set checks, test together, and I approve final merge. This page tracks my technical progress by skill.
 
 ## Builds
 
@@ -16,27 +16,26 @@ I'm a designer with a specialty in product and business strategy, shipping with 
 | [nym.design](https://nym.design) | Personal | Web. My design portfolio. |
 
 
-## AI-enabled shipping
+## My AI shipping journey
 
-- **Vote Or Else** — seven scheduled agents kept the guide current, each opening a pull request for me to accept or reject. Parallel agents authored the contests from a generated queue. Every push had to pass 398 tests and a source-quality gate, enforced by a hook that refuses the push, and I closed about one in twelve pull requests unmerged.
-- **Jury backend rewrite** — a new API (Fastify, Prisma, Postgres) built by agents from a written, chunked plan, with 197 automated tests that run on every pull request.
-- **Jury iOS, alone** — sole engineer from November 2025; shipped App Store releases 1.0.1 through 1.0.7.
+- **A design system** — In H2 2024 I learned how to set up a shipping environment and stand up a design system for Jury on iOS in React. Thank you Pasan for helping me get going.
+- **Some front-end** — In 2025, I built Jury beta's first flows in Swift and hired Denys and Mihir to configure gaps and extend the system.
+- **Then full-stack** — I've been shipping solo since and building other products, tools, and ideas.
 
-## Applied AI
+## Now I'm becoming AI native
 
-- **Jury** — spoken reflections: speech transcription, then a language-model response held to a schema. Safety is decided in code, not by the prompt: a moderation check, crisis resources for self-harm, and a second look at hate speech before blocking. 34 tests pin that routing, and each was checked by breaking the code to confirm it fails.
-- **Vote Or Else** — no model runs in the product; the work is verifying agent-drafted content. The build fails when a profile's dollar figure disagrees with the finance data, a heading no longer matches a ballot name, or a contest's sources score under 70.
-- **A statement-intake site** — speech-to-text so people can speak instead of type.
-- **A treatment planner** — Anthropic and OpenAI models called from cloud functions.
+- **Voice** — In Jury, people talk about their needs and describe their friends so we have to be very opinionated, thoughtful, and diligent in how we handle and converse back. Safety & style. On my witness intake form, people can type or speak their inputs.
+- **Writing** — On Vote Or Else, various agent swarms drafted the profiles for 1,248 California election contests on Vote Or Else; no model runs in the product itself. The system checks what we wrote and is designed to focus on objectivity, accessibility, and truthfulness.
+- **Classification** — For Pretty Bitch, a personal taxonomy, treatment library, system of contraindication labeling comes together to visualize your glow-up roadmap and make healthier suggestions.
+- **Personal Intelligence** — Tools for my own life. A money tracker that pulls my bank feed, files transactions by rule, and suggests a folder for anything it can't place (no model yet). A video editing tool. GTM CRM dashboards. A failed Neopets desktop widget, lol.
 
-## Infra
+## I can hold my own in Data Infrastructure but nowhere near close to Security/ML Research & experts would probably laugh at my setup.
 
+- **Data** — Postgres on Neon and Supabase with row-level security; Cloudflare R2 for media, uploaded straight from the phone.
+- **Pipelines** — Vote Or Else pulls campaign finance and legislative records on a weekly schedule and regenerates its data; build checks catch written figures that drift from the source.
 - **Hosting and deploys** — Vercel; Fly.io with Docker and database migrations run at release; Firebase.
-- **Data** — Postgres on Neon and Supabase with row-level security; Cloudflare R2 for media.
-- **Security** — field-level AES-256-GCM encryption for personal data, bot checks that fail closed, rate limits, strict content security policy, signed Stripe webhooks.
-- **Checks** — Jury's server tests run in GitHub Actions on every pull request; Vote Or Else gates every push locally.
-- **Not yet** — staging environments, monitoring and alerting, recorded eval runs against the live models.
+- **Security** — field-level AES-256-GCM encryption for personal data, bot checks that fail closed, rate limits, strict content security policy, signed Stripe webhooks. Still testing manually and improving automating gate-checks.
 
-## AI/ML
+## Total costs
 
-Nothing yet.
+Probably like $250-300/mo.
