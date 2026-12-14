@@ -1,4 +1,4 @@
-I design products and ship them end to end. Agents write most of the code; I write the spec, set the checks, test on the device, and decide what merges. This page tracks what I've shipped, by skill.
+I'm a designer with a specialty in product and business strategy, shipping with AI and learning as I go. I make plans and agents write 100% of code; we set checks, test together, and I approve final merge. This page tracks what my technical progress by skill.
 
 **Live:** [voteorelse.com](https://voteorelse.com) · [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) · [meetjury.com](https://meetjury.com) · [sizzler](https://github.com/nicoleym/sizzler)
 
