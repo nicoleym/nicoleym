@@ -5,24 +5,16 @@ I'm a designer with a specialty in product and business strategy, shipping with 
 | Build | Status | What it is |
 |---|---|---|
 | [Vote Or Else](https://voteorelse.com) | Live Product | Web app, plus a SwiftUI iOS build. Next.js, TypeScript, Postgres. A personal California ballot from a street address: 1,248 contests across all 58 counties, kept current by scheduled agents, with a film that re-encodes in the visitor's browser to show their own countdown. |
-| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. A dating app where friends sit as the jury. Voice recordings become written reflections, with safety handling decided in code. |
-| [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. A hero made of cut-out objects that respond to the pointer, built as a reusable module. |
-| [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. One scroll value drives the whole page: an object scene, a scroll-scrubbed logo film, a letter with a signature that draws itself, and a flashlight reveal, before the page hands scrolling back. |
-| [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake where people can speak instead of type, with personal data encrypted field by field. The cursor is a moth on a damped spring that flies, brakes, and folds its wings to perch. |
+| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. Friends describe you, make your profile, and swipe for you. Everyone hangs out IRL together. |
+| [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. An explosion of fun or a commentary on our collective numbing, built as a reusable module. |
+| [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. One scroll-based manifesto and a shut down investment reservation workflow. |
+| [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake where people can speak or type what they now about my attacks, with personal data encrypted field by field. A moth cursor. |
 | [smokecheeky.com](https://smokecheeky.com) | Prototype | Web. Plain JavaScript and three.js in a single file. A concept brand with a WebGL product scene built from layered cut-outs, a waitlist, and its own imagery lab for composing renders. |
-| [sizzler](https://github.com/nicoleym/sizzler) | Prototype | Local web tool. JavaScript. A timeline editor for coded product films; notes left on a scene go straight to a coding agent. |
-| [fragilefranchises.com](https://www.fragilefranchises.com) | Personal | Web. Plain JavaScript, no framework. A long read in chapters, opening on a neon sign drawn on canvas with a synthesized hum, then hand-built SVG charts and an evidence timeline. |
-| [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) | Personal | Web. React and Vite. Portfolio with scroll-scored sections, hand-traced SVG drawing, and its own design system. |
-| [nym.design](https://nym.design) | Personal | Web. A canvas hero, verified against the original at three screen sizes. |
+| [sizzler](https://github.com/nicoleym/sizzler) | Prototype | Local web tool. JavaScript. A timeline editor for coded product films; what I use to help create marketing content animating product and brand elements simultaneously. |
+| [fragilefranchises.com](https://www.fragilefranchises.com) | Personal | Web. Plain JavaScript, no framework. A long read of what happened to me. |
+| [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) | Personal | Web. React and Vite. My product portfolio. |
+| [nym.design](https://nym.design) | Personal | Web. My design portfolio. |
 
-## Design engineering and marketing
-
-- **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** — React. Scroll-scored sections, hand-traced SVG drawing, its own design system.
-- **Jury (iOS)** — SwiftUI interface and motion in the production app; about 940 commits since October 2024.
-- **[Vote Or Else](https://voteorelse.com)** — a personal ballot from an address: 1,248 contests made readable on a phone, with accessibility rules enforced as build errors.
-- **[sizzler](https://github.com/nicoleym/sizzler)** — a timeline editor for coded product films. Notes left in the editor are picked up by a coding agent.
-- **[nym.design](https://nym.design)** — canvas hero, verified against the original at three screen sizes.
-- **Film** — launch and campaign videos for Vote Or Else and product demos for Jury. The Thank You For Voting trailer is written as code and rendered frame by frame with Playwright and ffmpeg.
 
 ## AI-enabled shipping
 
