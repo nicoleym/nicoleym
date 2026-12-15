@@ -12,7 +12,6 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 And:
 
-- **[fragilefranchises.com](https://www.fragilefranchises.com)** `JavaScript` `no framework`
 - **[everybodywitness.org](https://www.everybodywitness.org)** `JavaScript` `Supabase` `serverless functions`
 - **[fucktech.ai](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
 - **[smokecheeky.com](https://smokecheeky.com)** `JavaScript` `three.js`
