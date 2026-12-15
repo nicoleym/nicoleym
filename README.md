@@ -1,4 +1,4 @@
-I'm a self-taught builder. This page tracks my work and technical progress.
+I'm a designer, product person, and builder. This page tracks my work and technical progress.
 
 ## Builds
 
