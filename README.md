@@ -25,7 +25,7 @@ And tinkering with:
 ## Becoming AI native
 
 - **Language** — On Jury, people speak about people so we have to be very opinionated, thoughtful, and diligent in how we handle these convos. Safety & style. On Vote, we write about government candidates so our system checks for objectivity, readability, and truthfulness.
-- **Classification** — A glow-up planning guide built off a taxonomy, treatment library, and system of contraindication labeling rules. A money system focused on transaction enrichment and budgeting.
+- **Classification** — PrettyBitch uses a taxonomy, treatment library, and system of contraindication labeling rules. Also working on a money tool focused on transaction enrichment and budgeting.
 - **Personal Software** — A layer naming plugin for ASCII objects, GTM CRM dashboards, maybe a failed Neopets widget!
 
 ## To continue learning...
