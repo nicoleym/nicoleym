@@ -14,7 +14,7 @@ And:
 
 - **[Statement intake](https://www.everybodywitness.org)** `JavaScript` `Supabase`
 - **[Investment reservation](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
-- **[A Healthy Cigarette prototype](https://smokecheeky.com)** `JavaScript` `three.js`
+- **[A "Healthy Cigarette" prototype & waitlist](https://smokecheeky.com)** `JavaScript` `three.js`
 - **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)** `JavaScript`
 
 
