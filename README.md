@@ -13,7 +13,7 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 | **[sizzler](https://github.com/nicoleym/sizzler)**<br><sub>Tool</sub> | Timeline editor for coded product films. | `JavaScript` |
 | **[fragilefranchises.com](https://www.fragilefranchises.com)**<br><sub>Web</sub> | Long read of what happened to me. | `JavaScript` `no framework` |
 | **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)**<br><sub>Web</sub> | Product portfolio. | `React` `Vite` |
-| **[nym.design](https://nym.design)**<br><sub>Web</sub> | Design portfolio. | — |
+| **[nym.design](https://nym.design)**<br><sub>Web</sub> | Design portfolio. | |
 
 
 ## My AI shipping journey
