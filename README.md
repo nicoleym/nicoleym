@@ -35,7 +35,7 @@ I can hold my own in Data Infrastructure but nowhere near close to Security/ML R
 
 - **Data** — Postgres on Neon and Supabase with row-level security; Cloudflare R2 for media handling.
 - **Pipelines** — scheduled pulls from public-records and bank-feed APIs; generated datasets versioned in the repo; build-time checks for drift between source data and written content.
-- **Hosting and deploys** — Vercel; Fly.io with Docker and Prisma database migrations; Firebase & AWS.
+- **Hosting & deploys** — Vercel; Fly.io with Docker and Prisma database migrations; Firebase & AWS.
 - **Security** — field-level encryption for personal data, bot checks that fail closed, rate limits, content security policy, signed Stripe webhooks. Still testing manually mostly; needs more data.
 
 ## Total costs
