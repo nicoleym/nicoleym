@@ -8,10 +8,9 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 | **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** | Product portfolio. | `React` `Vite` |
 | **Jury App** | Launched on App Store. | `SwiftUI` `Fastify` `Prisma` `Postgres` |
 | **[Jury Site](https://meetjury.com)** | Built reusably. | `Next.js` `TypeScript` `Tailwind` |
-| **[Phonegate](https://www.fragilefranchises.com)** | Truth of what happened to me. | `JavaScript` `no framework` |
-| **[Witness](https://www.everybodywitness.org)** | Statement intake. | `JavaScript` `Supabase` `serverless functions` |
-| **[fucktech.ai](https://www.fucktech.ai)** | Investment reservation. | `Next.js` `TypeScript` `Stripe` `Supabase` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
+
+And:
 
 
 ## My AI shipping journey
