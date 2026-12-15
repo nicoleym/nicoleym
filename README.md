@@ -12,8 +12,6 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 | **[Witness](https://www.everybodywitness.org)** | Statement intake. | `JavaScript` `Supabase` `serverless functions` |
 | **[fucktech.ai](https://www.fucktech.ai)** | Investment reservation. | `Next.js` `TypeScript` `Stripe` `Supabase` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
-| **[Smoke Cheeky](https://smokecheeky.com)** | Concept brand and waitlist. | `JavaScript` `three.js` |
-| **[Sizzler](https://github.com/nicoleym/sizzler)** | Timeline editor for coded product films. | `JavaScript` |
 
 
 ## My AI shipping journey
