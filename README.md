@@ -6,7 +6,7 @@ I'm a designer, product person, and builder. This page tracks my work and techni
 |:---|:---|:---|
 | **[nym.design](https://nym.design)** | Design portfolio. | |
 | **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** | Product portfolio. | `React` `Vite` `CSS` `Vercel` |
-| **Jury App** | Launched on App Store. | **iOS:** `Swift` `SwiftUI` `Sign in with Apple` `Google Sign-In` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Postgres` `Zod` `Cloudflare R2` `Twilio Verify` `Stripe` `OpenAI` `Vitest` `Docker` `Fly.io` `GitHub Actions` |
+| **Jury App** | Launched on App Store. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `Vitest` `Docker` `Fly.io` `GitHub Actions` |
 | **[Jury Site](https://meetjury.com)** | Built reusably. | `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Drizzle` `Neon Postgres` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
 
