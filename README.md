@@ -10,9 +10,9 @@ I'm a designer, product person, and builder. This page tracks my work and techni
 
 And:
 
-- **[A glow-up assistant prototype](https://www.prettybitch.ai)**
-- **[A "Healthy Cigarette" prototype & waitlist](https://smokecheeky.com)**
-- **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)**
+- **[Pretty Bitch](https://www.prettybitch.ai)** | A glow-up assistant prototype & brand playground
+- **[Smoke Cheeky](https://smokecheeky.com)** | A "Healthy Cigarette" prototype & waitlist
+- **[Sizzler](https://github.com/nicoleym/sizzler)** | A widget to edit marketing films made by code
 
 
 ## My AI shipping journey
