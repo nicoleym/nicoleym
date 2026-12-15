@@ -12,10 +12,10 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 And:
 
-- **[everybodywitness.org](https://www.everybodywitness.org)** `JavaScript` `Supabase`
-- **[fucktech.ai](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
-- **[smokecheeky.com](https://smokecheeky.com)** `JavaScript` `three.js`
-- **[sizzler](https://github.com/nicoleym/sizzler)** `JavaScript`
+- **[Statement intake](https://www.everybodywitness.org)** `JavaScript` `Supabase`
+- **[Investment reservation](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
+- **[A Healthy Cigarette prototype](https://smokecheeky.com)** `JavaScript` `three.js`
+- **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)** `JavaScript`
 
 
 ## My AI shipping journey
@@ -24,13 +24,13 @@ And:
 - **Some front-end** — In 2025, I built Jury beta's first flows in Swift and hired Denys and Mihir to configure gaps and extend the system.
 - **Then full-stack** — These days I'm shipping solo and building more stuff to learn.
 
-## Now I'm becoming AI native
+## Now I'm becoming AI native...
 
 - **Language** — On Jury, people speak about people so we have to be very opinionated, thoughtful, and diligent in how we handle these convos. Safety & style. On Vote, we write about government candidates so our system checks for objectivity, accessibility, and truthfulness.
 - **Classification** — A glow-up planning guide built off a taxonomy, treatment library, and system of contraindication labeling rules. A money system focused on transaction enrichment and custom budgets.
 - **Personal Software** — A video editing tool, GTM CRM dashboards, maybe a failed Neopets widget!
 
-## Stil learning 
+## & stil learning 
 I can hold my own in Data Infrastructure but nowhere near close to Security/ML Research & experts would probably laugh at my setup.
 
 - **Data** — Postgres on Neon and Supabase with row-level security; Cloudflare R2 for media handling.
