@@ -6,7 +6,7 @@ I'm a designer, product person, and builder. This page tracks my work and techni
 |:---|:---|:---|
 | **[Jury App & Site](https://meetjury.com)** | Launched on App Store. Site built reusably. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Neon Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `ElevenLabs` `Vitest` `Docker` `Fly.io` `GitHub Actions`<br>**Site:** `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
-| **[FragileFranchises.com](https://fragilefranchises.com)** | Interactive evidence story. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
+| **[It's a long story](https://fragilefranchises.com)** | The surveillance problem. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
 
 And:
 
