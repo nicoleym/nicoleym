@@ -4,16 +4,16 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 | Build | What it is | Stack |
 |---|---|---|
-| **[Vote Or Else](https://voteorelse.com)**<br><sub>Web · App</sub> | A personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
+| **[Vote Or Else](https://voteorelse.com)**<br><sub>Web · App</sub> | Personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
 | **Jury**<br><sub>App</sub> | Launched on App Store. | `SwiftUI` `Fastify` `Prisma` `Postgres` |
 | **[meetjury.com](https://meetjury.com)**<br><sub>Web</sub> | Built reusably. | `Next.js` `TypeScript` `Tailwind` |
-| **[fucktech.ai](https://www.fucktech.ai)**<br><sub>Web</sub> | A closed investment reservation workflow. | `Next.js` `TypeScript` `Stripe` `Supabase` |
+| **[fucktech.ai](https://www.fucktech.ai)**<br><sub>Web</sub> | Closed investment reservation workflow. | `Next.js` `TypeScript` `Stripe` `Supabase` |
 | **[everybodywitness.org](https://www.everybodywitness.org)**<br><sub>Web</sub> | Statement intake. | `JavaScript` `Supabase` `serverless functions` |
-| **[smokecheeky.com](https://smokecheeky.com)**<br><sub>Web</sub> | A concept brand and waitlist. | `JavaScript` `three.js` |
-| **[sizzler](https://github.com/nicoleym/sizzler)**<br><sub>Tool</sub> | A timeline editor for coded product films. | `JavaScript` |
-| **[fragilefranchises.com](https://www.fragilefranchises.com)**<br><sub>Web</sub> | A long read of what happened to me. | `JavaScript` `no framework` |
-| **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)**<br><sub>Web</sub> | My product portfolio. | `React` `Vite` |
-| **[nym.design](https://nym.design)**<br><sub>Web</sub> | My design portfolio. | — |
+| **[smokecheeky.com](https://smokecheeky.com)**<br><sub>Web</sub> | Concept brand and waitlist. | `JavaScript` `three.js` |
+| **[sizzler](https://github.com/nicoleym/sizzler)**<br><sub>Tool</sub> | Timeline editor for coded product films. | `JavaScript` |
+| **[fragilefranchises.com](https://www.fragilefranchises.com)**<br><sub>Web</sub> | Long read of what happened to me. | `JavaScript` `no framework` |
+| **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)**<br><sub>Web</sub> | Product portfolio. | `React` `Vite` |
+| **[nym.design](https://nym.design)**<br><sub>Web</sub> | Design portfolio. | — |
 
 
 ## My AI shipping journey
