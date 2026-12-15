@@ -1,4 +1,4 @@
-I'm a designer, product person, and builder. 
+I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmuther.com), and builder. 
 
 ## Work
 
