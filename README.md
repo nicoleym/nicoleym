@@ -4,16 +4,16 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 | Build | What it is | Stack |
 |---|---|---|
-| **[nym.design](https://nym.design)**<br><sub>Web</sub> | Design portfolio. | |
-| **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)**<br><sub>Web</sub> | Product portfolio. | `React` `Vite` |
-| **Jury App**<br><sub>App</sub> | Launched on App Store. | `SwiftUI` `Fastify` `Prisma` `Postgres` |
-| **[Jury Site](https://meetjury.com)**<br><sub>Web</sub> | Built reusably. | `Next.js` `TypeScript` `Tailwind` |
-| **[Phonegate](https://www.fragilefranchises.com)**<br><sub>Web</sub> | Truth of what happened to me. | `JavaScript` `no framework` |
-| **[Witness](https://www.everybodywitness.org)**<br><sub>Web</sub> | Statement intake. | `JavaScript` `Supabase` `serverless functions` |
-| **[fucktech.ai](https://www.fucktech.ai)**<br><sub>Web</sub> | Investment reservation. | `Next.js` `TypeScript` `Stripe` `Supabase` |
-| **[VoteOrElse.com](https://voteorelse.com)**<br><sub>Web · App</sub> | Personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
-| **[Smoke Cheeky](https://smokecheeky.com)**<br><sub>Web</sub> | Concept brand and waitlist. | `JavaScript` `three.js` |
-| **[Sizzler](https://github.com/nicoleym/sizzler)**<br><sub>Tool</sub> | Timeline editor for coded product films. | `JavaScript` |
+| **[nym.design](https://nym.design)** | Design portfolio. | |
+| **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** | Product portfolio. | `React` `Vite` |
+| **Jury App** | Launched on App Store. | `SwiftUI` `Fastify` `Prisma` `Postgres` |
+| **[Jury Site](https://meetjury.com)** | Built reusably. | `Next.js` `TypeScript` `Tailwind` |
+| **[Phonegate](https://www.fragilefranchises.com)** | Truth of what happened to me. | `JavaScript` `no framework` |
+| **[Witness](https://www.everybodywitness.org)** | Statement intake. | `JavaScript` `Supabase` `serverless functions` |
+| **[fucktech.ai](https://www.fucktech.ai)** | Investment reservation. | `Next.js` `TypeScript` `Stripe` `Supabase` |
+| **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | `Next.js` `TypeScript` `Postgres` `SwiftUI` |
+| **[Smoke Cheeky](https://smokecheeky.com)** | Concept brand and waitlist. | `JavaScript` `three.js` |
+| **[Sizzler](https://github.com/nicoleym/sizzler)** | Timeline editor for coded product films. | `JavaScript` |
 
 
 ## My AI shipping journey
