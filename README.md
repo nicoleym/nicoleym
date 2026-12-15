@@ -4,13 +4,13 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 | Build | Status | What it is |
 |---|---|---|
-| [Vote Or Else](https://voteorelse.com) | Live Product | Web app, plus a SwiftUI iOS and WatchOS build. Next.js, TypeScript, Postgres. A personal California ballot buddy, kept current by scheduled agents. Site now hosts original experience and case study. |
-| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. Friends describe you, make your profile, and swipe for you. Everyone hangs out IRL together. Launched on App Store, since taken down. |
-| [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. An explosion of fun or a commentary on our collective numbing? Built as a reusable module. |
-| [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. One scroll-based manifesto and a shut down investment reservation workflow. |
-| [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake form, with personal data encrypted field by field. A moth cursor. |
-| [smokecheeky.com](https://smokecheeky.com) | Prototype | Web. Plain JavaScript and three.js in a single file. A concept brand with a WebGL product scene and a waitlist. |
-| [sizzler](https://github.com/nicoleym/sizzler) | Prototype | Local web tool. JavaScript. A timeline editor for coded product films; what I use to help market code. |
+| [Vote Or Else](https://voteorelse.com) | Live Product | Web app, plus a SwiftUI iOS and WatchOS build. Next.js, TypeScript, Postgres. A personal California ballot buddy. |
+| Jury | Live Product | iOS app in SwiftUI, with a Fastify, Prisma and Postgres API. Launched on App Store, since taken down. |
+| [meetjury.com](https://meetjury.com) | Live Product | Marketing site. Next.js, TypeScript, Tailwind. Built reusably. |
+| [fucktech.ai](https://www.fucktech.ai) | Live Product | Web app. Next.js, TypeScript, Stripe, Supabase. A closed investment reservation workflow. |
+| [everybodywitness.org](https://www.everybodywitness.org) | Live Product | Web app. Plain JavaScript, Supabase, serverless functions. Statement intake. |
+| [smokecheeky.com](https://smokecheeky.com) | Prototype | Web. Plain JavaScript and three.js in a single file. A concept brand and waitlist. |
+| [sizzler](https://github.com/nicoleym/sizzler) | Prototype | Local web tool. JavaScript. A timeline editor for coded product films. |
 | [fragilefranchises.com](https://www.fragilefranchises.com) | Personal | Web. Plain JavaScript, no framework. A long read of what happened to me. |
 | [nicoleyoungmuther.com](https://www.nicoleyoungmuther.com) | Personal | Web. React and Vite. My product portfolio. |
 | [nym.design](https://nym.design) | Personal | Web. My design portfolio. |
