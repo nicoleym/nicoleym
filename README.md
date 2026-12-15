@@ -1,4 +1,4 @@
-I'm a designer with a specialty in product and business strategy, shipping and building AI. I make plans and agents write 100% of code; we set checks, test together, then I approve final merge. This page tracks my projects and technical progress.
+I'm a designer with a specialty in product and business strategy, shipping and building AI. I make plans and agents write 100% of code; we set checks, test together, then I approve final merge. This page tracks my work and technical progress.
 
 ## Builds
 
