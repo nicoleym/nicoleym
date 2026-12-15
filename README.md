@@ -12,7 +12,7 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 And tinkering with:
 
 - **[Pretty Bitch](https://www.prettybitch.ai)** A glow-up assistant & brand playground
-- **[Smoke Cheeky](https://smokecheeky.com)** A prototype for a healthy cig & waitlist
+- **[Smoke Cheeky](https://smokecheeky.com)** A prototype for an Erewhon cig & waitlist
 - **[Sizzler](https://github.com/nicoleym/sizzler)** A widget to edit marketing films made by code
 
 
