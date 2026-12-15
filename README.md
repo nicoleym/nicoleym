@@ -8,7 +8,8 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 | **[VoteOrElse.com](https://voteorelse.com)** | Your California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
 | **[Total Surveillance & White Collar Crime](https://fragilefranchises.com)** | Documenting what happened. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
 
-And:
+
+And tinkering with:
 
 - **[Pretty Bitch](https://www.prettybitch.ai)** A glow-up assistant & brand playground
 - **[Smoke Cheeky](https://smokecheeky.com)** A prototype for a healthy cig & waitlist
