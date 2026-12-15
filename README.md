@@ -40,4 +40,4 @@ I can hold my own in Data Infrastructure but nowhere near close to Security/ML R
 
 ## Total costs
 
-Est.: $250-300/mo.
+Est.: $250-300/mo.*
