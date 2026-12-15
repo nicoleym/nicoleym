@@ -12,9 +12,9 @@ I'm a designer, product person, and builder. This page tracks my work and techni
 
 And:
 
-- **[Statement intake](https://www.everybodywitness.org)** `JavaScript` `Vercel Functions` `Supabase` `Postgres` `ElevenLabs` `Cloudflare Turnstile` `AES-256-GCM`
-- **[A "Healthy Cigarette" prototype & waitlist](https://smokecheeky.com)** `JavaScript` `three.js` `Vercel Functions` `Vercel Blob`
-- **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)** `React` `Vite` `Node.js`
+- **[Statement intake](https://www.everybodywitness.org)**
+- **[A "Healthy Cigarette" prototype & waitlist](https://smokecheeky.com)**
+- **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)**
 
 
 ## My AI shipping journey
