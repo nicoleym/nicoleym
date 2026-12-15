@@ -32,7 +32,7 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 I can hold my own in Data Infrastructure but nowhere near close to Security/ML Research & experts would probably laugh at my setup.
 
 - **Data** — Postgres on Neon and Supabase with row-level security; Cloudflare R2 for media handling.
-- **Pipelines** — Vote pulls campaign finance and legislative records weekly, catching drift.
+- **Pipelines** — scheduled pulls from public-records and bank-feed APIs; generated datasets versioned in the repo; build-time checks for drift between source data and written content.
 - **Hosting and deploys** — Vercel; Fly.io with Docker and Prisma database migrations; Firebase & AWS.
 - **Security** — field-level encryption for personal data, bot checks that fail closed, rate limits, content security policy, signed Stripe webhooks. Still testing manually mostly; needs more data.
 
