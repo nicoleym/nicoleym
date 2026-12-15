@@ -1,7 +1,5 @@
 I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmuther.com), and builder. 
 
-## Work
-
 <table>
 <tr>
 <td><b><a href="https://meetjury.com">Jury</a></b></td>
