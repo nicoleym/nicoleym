@@ -3,7 +3,7 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 ## Builds
 
 | Build | What it is <img width="320" height="1"> | Stack <img width="300" height="1"> |
-|---|---|---|
+|:---|:---|:---|
 | **[nym.design](https://nym.design)** | Design portfolio. | |
 | **[nicoleyoungmuther.com](https://www.nicoleyoungmuther.com)** | Product portfolio. | `React` `Vite` |
 | **Jury App** | Launched on App Store. | `SwiftUI` `Fastify` `Prisma` `Postgres` |
