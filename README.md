@@ -12,11 +12,11 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 And:
 
-- **[fucktech.ai](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
+- **[fragilefranchises.com](https://www.fragilefranchises.com)** `JavaScript` `no framework`
 - **[everybodywitness.org](https://www.everybodywitness.org)** `JavaScript` `Supabase` `serverless functions`
+- **[fucktech.ai](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
 - **[smokecheeky.com](https://smokecheeky.com)** `JavaScript` `three.js`
 - **[sizzler](https://github.com/nicoleym/sizzler)** `JavaScript`
-- **[fragilefranchises.com](https://www.fragilefranchises.com)** `JavaScript` `no framework`
 
 
 ## My AI shipping journey
