@@ -6,7 +6,6 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 |:---|:---|:---|
 | **[Jury](https://meetjury.com)** | Launched on iOS App Store. Built twice. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Neon Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `ElevenLabs` `Vitest` `Docker` `Fly.io` `GitHub Actions`<br>**Site:** `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Your California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
-| **[Total Surveillance & White Collar Crime](https://fragilefranchises.com)** | Documenting what happened. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
 
 
 And tinkering with:
