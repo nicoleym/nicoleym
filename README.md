@@ -12,7 +12,7 @@ I'm a designer with a specialty in product and business strategy, shipping and b
 
 And:
 
-- **[everybodywitness.org](https://www.everybodywitness.org)** `JavaScript` `Supabase` `serverless functions`
+- **[everybodywitness.org](https://www.everybodywitness.org)** `JavaScript` `Supabase`
 - **[fucktech.ai](https://www.fucktech.ai)** `Next.js` `TypeScript` `Stripe` `Supabase`
 - **[smokecheeky.com](https://smokecheeky.com)** `JavaScript` `three.js`
 - **[sizzler](https://github.com/nicoleym/sizzler)** `JavaScript`
