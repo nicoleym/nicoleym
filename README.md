@@ -24,8 +24,8 @@ And:
 ## Now I'm becoming AI native...
 
 - **Language** — On Jury, people speak about people so we have to be very opinionated, thoughtful, and diligent in how we handle these convos. Safety & style. On Vote, we write about government candidates so our system checks for objectivity, readability, and truthfulness.
-- **Classification** — A glow-up planning guide built off a taxonomy, treatment library, and system of contraindication labeling rules. A money system focused on transaction enrichment and custom budgets.
-- **Personal Software** — A video editing tool, GTM CRM dashboards, maybe a failed Neopets widget!
+- **Classification** — A glow-up planning guide built off a taxonomy, treatment library, and system of contraindication labeling rules. A money system focused on transaction enrichment and budgeting.
+- **Personal Software** — A layer naming plugin for ASCII objects, GTM CRM dashboards, maybe a failed Neopets widget!
 
 ## & still learning 
 I can hold my own in Data Infrastructure but nowhere near close to Security/ML Research & experts would probably laugh at my setup.
