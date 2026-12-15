@@ -6,11 +6,11 @@ I'm a designer, product person, and builder. This page tracks my work and techni
 |:---|:---|:---|
 | **[Jury App & Site](https://meetjury.com)** | Launched on App Store. Site built reusably. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Neon Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `ElevenLabs` `Vitest` `Docker` `Fly.io` `GitHub Actions`<br>**Site:** `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
-| **[It's a long story](https://fragilefranchises.com)** | The surveillance problem. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
+| **[Surveillance-gate](https://fragilefranchises.com)** | Documenting what happened. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
 
 And:
 
-- **[Statement intake](https://www.everybodywitness.org)**
+- **[A glow-up assistant prototype](https://www.prettybitch.ai)**
 - **[A "Healthy Cigarette" prototype & waitlist](https://smokecheeky.com)**
 - **[A widget to edit marketing films made by code](https://github.com/nicoleym/sizzler)**
 
