@@ -4,7 +4,7 @@ I'm a designer, product person, and builder.
 
 | Build | What it is <img width="320" height="1"> | Stack <img width="300" height="1"> |
 |:---|:---|:---|
-| **[Jury App & Site](https://meetjury.com)** | Launched on App Store. Site built reusably. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Neon Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `ElevenLabs` `Vitest` `Docker` `Fly.io` `GitHub Actions`<br>**Site:** `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
+| **[Jury App & Site](https://meetjury.com)** | Launched on iOS App Store. Built twice. | **iOS:** `Swift` `SwiftUI` `APNs` `PostHog` `Branch`<br>**API:** `TypeScript` `Fastify` `Prisma` `Neon Postgres` `Zod` `Cloudflare R2` `Twilio` `Stripe` `OpenAI` `ElevenLabs` `Vitest` `Docker` `Fly.io` `GitHub Actions`<br>**Site:** `Next.js` `React` `TypeScript` `Tailwind` `Vercel` |
 | **[VoteOrElse.com](https://voteorelse.com)** | Personal California ballot buddy. | **Web:** `Next.js` `React` `TypeScript` `Tailwind` `Zod` `OpenAPI` `Vercel`<br>**Data:** `Python`<br>**Tests:** `Vitest` `Playwright` `axe-core`<br>**iOS:** `SwiftUI` `SwiftData` |
 | **[Total Surveillance & White Collar Crime](https://fragilefranchises.com)** | Documenting what happened. | `HTML` `CSS` `JavaScript` `Canvas` `Node.js` `Vercel` |
 
