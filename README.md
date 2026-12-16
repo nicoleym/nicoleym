@@ -18,4 +18,4 @@ And tinkering with:
 
 - **[Pretty Bitch](https://prettybitch.ai)** A glow-up assistant & brand playground
 - **[Smoke Cheeky](https://smokecheeky.com)** A prototype for an Erewhon cig & waitlist
-- **[~~Sizzler~~Studio!**](https://github.com/nicoleym/sizzler)** A widget to edit marketing films made by code
+- **[~~Sizzler~~ Studio!**](https://github.com/nicoleym/sizzler)** A widget to edit marketing films made by code
