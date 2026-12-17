@@ -13,7 +13,7 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 </tr>
 <tr>
 <td><b><a href="https://youtu.be/LjGQwO-vhsw">NeoMac</a></b></td>
-<td width="320">Your Neopet, alive on your Mac desktop.</td>
+<td width="320">Your Neopet on your desktop.</td>
 <td width="300"><b>macOS:</b> <code>Swift</code> <code>SwiftUI</code> <code>AppKit</code> <code>SceneKit</code> <code>WebKit</code> <code>Vision</code></td>
 </tr>
 </table>
