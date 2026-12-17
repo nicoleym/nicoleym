@@ -21,6 +21,6 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 
 And tinkering with:
 
-- **[Pretty Bitch](https://prettybitch.ai)** A glow-up assistant & brand playground
+- **[Pretty Bitch](https://prettybitch.ai)** A glow-up assistant prototype & brand playground
 - **[Smoke Cheeky](https://smokecheeky.com)** A concept for an Erewhon cig & waitlist
 - **[~~Sizzler~~ Studio!](https://github.com/nicoleym/sizzler)** A new way of company building...?
