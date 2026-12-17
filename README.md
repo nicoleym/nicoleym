@@ -12,7 +12,7 @@ I'm a [designer](https://nym.design), [product person](https://www.nicoleyoungmu
 <td width="300"><b>Web:</b> <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Zod</code> <code>OpenAPI</code> <code>Vercel</code><br><b>Data:</b> <code>Python</code><br><b>Tests:</b> <code>Vitest</code> <code>Playwright</code> <code>axe-core</code><br><b>iOS:</b> <code>SwiftUI</code> <code>SwiftData</code></td>
 </tr>
 <tr>
-<td><b><a href="https://youtu.be/LjGQwO-vhsw">NeoMac</a></b></td>
+<td><b><a href="https://youtu.be/LjGQwO-vhsw">Desktop Neopet</a></b></td>
 <td width="320">Your Neopet on your desktop.</td>
 <td width="300"><b>macOS:</b> <code>Swift</code> <code>SwiftUI</code> <code>AppKit</code> <code>SceneKit</code> <code>WebKit</code> <code>Vision</code></td>
 </tr>
