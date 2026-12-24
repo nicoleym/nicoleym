@@ -19,6 +19,6 @@ And tinkering with:
 
 - **[Pretty Bitch](https://prettybitch.ai)** A glow-up assistant prototype & brand playground
 - **[Smoke Cheeky](https://smokecheeky.com)** A concept for an Erewhon cig & waitlist
-- **[~~Sizzler~~ Studio!](https://github.com/nicoleym/sizzler)** A new way of company building...?
+- **[Sizzler & Studio!]** New ways of company building...?
 
 **Stack:** `Swift`, `SwiftUI` and `SwiftData` on iOS and macOS, with `AppKit`, `SceneKit`, `WebKit`, `Vision`, `AVFoundation`, `Core Image`, `VideoToolbox` and `APNs`; `TypeScript`, `Next.js`, `React`, `Vite` and `Tailwind` on the web, or plain `HTML`, `CSS`, `JavaScript` and `Canvas`; `Fastify`, `NestJS`, `Prisma`, `Drizzle`, `Neon Postgres`, `Zod`, `OpenAPI`, `Cloudflare R2` and `AWS` behind it, sometimes `Firebase` or `Supabase`; `Stripe`, `Shopify`, `Twilio`, `Resend`, `Postmark`, `Google Sign-In`, `OpenAI`, `Claude`, `ElevenLabs`, `PostHog` and `Branch` plugged in; `Python` for data, and with `NumPy`, `Pillow`, `Blender` and `ffmpeg` for art and film; `Vitest`, `Playwright` and `axe-core` for tests; `Docker`, `Fly.io`, `Vercel` and `GitHub Actions` to ship.
