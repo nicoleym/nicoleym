@@ -21,4 +21,4 @@ And tinkering with:
 - **[Smoke Cheeky](https://smokecheeky.com)** A concept for an Erewhon cig & waitlist
 - **[~~Sizzler~~ Studio!](https://github.com/nicoleym/sizzler)** A new way of company building...?
 
-**Stack:** `Swift` and `SwiftUI` on iOS and macOS; `TypeScript`, `Next.js`, `React` and `Tailwind` on the web; `Fastify`, `Prisma` and `Postgres` behind it; `Python` for data; `Vercel` and `Fly.io` to ship.
+**Stack:** `Swift`, `SwiftUI` and `SwiftData` on iOS and macOS, with `AppKit`, `SceneKit`, `WebKit`, `Vision` and `APNs`; `TypeScript`, `Next.js`, `React` and `Tailwind` on the web; `Fastify`, `Prisma`, `Neon Postgres`, `Zod`, `OpenAPI` and `Cloudflare R2` behind it; `Stripe`, `Twilio`, `OpenAI`, `ElevenLabs`, `PostHog` and `Branch` plugged in; `Python` for data; `Vitest`, `Playwright` and `axe-core` for tests; `Docker`, `Fly.io`, `Vercel` and `GitHub Actions` to ship.
